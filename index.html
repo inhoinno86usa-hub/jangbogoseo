@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>장보고서 개인정보처리방침</title>
+<style>
+:root{color-scheme:light dark;--bg:#e8ecea;--card:#fff;--ink:#111413;--soft:#56605c;--main:#0d3d30;--line:#e3e8e5}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1210;--card:#18201d;--ink:#edf2f0;--soft:#a3afaa;--main:#bfe3d5;--line:#2b3632}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:1.75rem;line-height:1.3;margin:0 0 4px}
+h2{font-size:1.15rem;color:var(--main);margin:0 0 8px}
+section{background:var(--card);border-radius:16px;padding:20px;margin-top:12px}
+p{margin:0 0 8px}p:last-child,ul:last-child{margin-bottom:0}ul{margin:0 0 8px;padding-left:1.2em}
+.soft{color:var(--soft)}a{color:var(--main)}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px}th,td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}th{color:var(--soft);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>장보고서 개인정보처리방침</h1>
+<p class="soft">Android 앱 ‘장보고서’(com.inno.jangbogoseo) · 시행일 2026년 12월 25일</p>
+
+<section><h2>요약</h2>
+<ul>
+<li>장보고서가 읽은 구매 기록은 <strong>사용자의 휴대폰에만</strong> 저장됩니다.</li>
+<li>앱에 인터넷 권한이 없습니다. 개발자는 사용자의 기록을 받거나 볼 수 없습니다.</li>
+<li>회원 가입, 광고, 이용 통계 수집이 없습니다.</li>
+</ul></section>
+
+<section><h2>1. 앱이 다루는 정보와 목적</h2>
+<p>모두 품목별 구매 주기와 다시 살 때를 알려 주고 장보기 목록을 만드는 데만 씁니다.</p>
+<div class="wrap"><table>
+<tr><th>기능</th><th>다루는 정보</th></tr>
+<tr><td>주문내역 읽기<br>(접근성 권한)</td><td>사용자가 켠 쇼핑 앱의 주문일, 상품명, 옵션, 수량, 가격, 배송·취소·환불 상태, 상품 사진</td></tr>
+<tr><td>주문 알림 읽기<br>(알림 읽기 권한)</td><td>사용자가 켠 쇼핑 앱의 주문·배송 알림에 있는 상품명, 수량, 금액, 주문 상태. 주문번호는 원래 번호로 되돌릴 수 없게 바꾼 값만 저장</td></tr>
+<tr><td>영수증 넣기</td><td>사용자가 찍거나 고른 영수증 사진에서 읽은 매장, 날짜, 상품명, 수량, 가격</td></tr>
+<tr><td>직접 입력</td><td>고친 품목 이름, 샀어요·아직 있어요 표시, 장보기 목록</td></tr>
+</table></div></section>
+
+<section><h2>2. 접근성 서비스 사용</h2>
+<p>장보고서는 Android 접근성 서비스(AccessibilityService API)를 사용합니다. 장애인 보조 도구는 아닙니다. 앱 안에서 별도로 안내하고 동의를 받은 뒤에만 사용합니다.</p>
+<ul>
+<li>사용자가 새 주문 불러오기를 누르면, 사용자가 켠 쇼핑 앱을 열어 주문내역으로 이동하고 화면의 글자를 읽습니다. 가리는 광고 창은 닫습니다.</li>
+<li>글자를 제공하지 않는 화면은 잠시 캡처해 휴대폰 안에서 인식하고 바로 버립니다. 상품 사진은 사진 부분만 잘라 저장합니다.</li>
+<li>장보기를 시작하면 어느 쇼핑 앱이 열려 있는지 확인해 그 위에 장보기 목록을 띄웁니다.</li>
+<li>구매·결제·취소를 누르지 않고 글자를 입력하지 않습니다. 비밀번호, 인증 번호, 결제 정보는 저장하지 않습니다. 로그인이나 본인 확인 화면에서는 멈춥니다.</li>
+</ul></section>
+
+<section><h2>3. 보관 위치와 보호</h2>
+<p>기록과 사진은 다른 앱이 접근할 수 없는 앱 전용 저장 공간에 보관합니다. 휴대폰의 자동 백업 대상에서도 제외합니다.</p></section>
+
+<section><h2>4. 제3자 제공과 전송</h2>
+<p>개발자를 포함해 누구에게도 자동으로 보내지 않습니다. 정보가 앱 밖으로 나가는 것은 사용자가 직접 다음을 할 때뿐입니다.</p>
+<ul>
+<li>장보기 목록 보내기</li>
+<li>기록 옮기기에서 파일로 저장하기. 이 파일에는 구매 내역이 그대로 들어 있습니다.</li>
+<li>화면 구조 기록 보내기. 기본으로 꺼져 있으며, 상품명·이름·주소·금액을 가려서 남깁니다.</li>
+</ul></section>
+
+<section><h2>5. 보관 기간과 삭제</h2>
+<ul>
+<li>구매 기록은 사용자가 지울 때까지 보관합니다. 앱 설정에서 쇼핑 앱별로 지울 수 있고, 영수증은 구매 기록 화면에서 지울 수 있습니다.</li>
+<li>해석하지 못한 주문 알림은 이름·연락처·주소를 가린 뒤 최대 14일 보관하고 다음 처리 때 지웁니다.</li>
+<li>앱을 삭제하거나 휴대폰 설정에서 앱 데이터를 지우면 앱이 저장한 기록이 모두 지워집니다. 사용자가 따로 저장한 파일은 직접 지워야 합니다.</li>
+</ul></section>
+
+<section><h2>6. 권한 거부와 철회</h2>
+<p>동의하지 않아도 영수증 넣기와 장보기 목록은 쓸 수 있습니다. 휴대폰 설정에서 접근성 권한과 알림 읽기 권한을 언제든 끌 수 있고, 앱 설정에서 쇼핑 앱별로 끌 수 있습니다.</p></section>
+
+<section><h2>7. 개발자와 문의</h2>
+<p>개발자: 장보고서 개발자 (GitHub: inhoinno86usa-hub)</p>
+<p>개인정보 문의: <a href="https://github.com/inhoinno86usa-hub/jangbogoseo/issues">문의 게시판</a>. 누구나 볼 수 있는 곳이니 구매 내역이나 개인정보는 적지 마세요.</p>
+<p class="soft">각 쇼핑 앱의 이름과 상표는 해당 회사의 것이며, 장보고서는 이 회사들과 제휴하거나 보증받은 앱이 아닙니다.</p></section>
+
+<section><h2>8. 바뀔 때</h2>
+<p>내용이 바뀌면 이 페이지에 시행일과 함께 알립니다. 다루는 정보나 쓰는 목적이 바뀌면 앱에서 다시 동의를 받습니다.</p></section>
+</main>
+</body>
+</html>
